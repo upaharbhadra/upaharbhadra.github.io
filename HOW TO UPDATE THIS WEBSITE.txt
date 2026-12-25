@@ -1,0 +1,35 @@
+HOW TO UPDATE www.upaharbhadra.com
+==================================
+
+The website is hosted free on GitHub Pages:
+  https://github.com/upaharbhadra/upaharbhadra.github.io
+Any file you change there goes live in about a minute.
+
+WHAT EACH FILE DOES
+  index.html   the design and code (you don't need to touch it)
+  content.js   ALL topics, sub-topics, video links and notes - the only file you edit
+  upahar.jpg   your photo
+  og.jpg       the picture shown when someone shares your link
+  CNAME        tells GitHub your domain (www.upaharbhadra.com) - never delete it
+
+ADD A VIDEO TO A LESSON THAT IS "COMING SOON"
+  1. On GitHub, open content.js and click the pencil (Edit).
+  2. Find the lesson by its title.
+  3. Change "status": "soon" to "status": "live", and put the 11 characters after
+     youtu.be/ into "youtube".
+  4. Click "Commit changes".
+
+ADD A NEW SUB-TOPIC OR TOPIC
+  Copy an existing lesson block, give it a new "id" and the right "topic".
+  For a new topic, add a block to "topics" first.
+
+The website shows topics and sub-topics only. The "part" field (like 4b) is just for
+YouTube and Instagram titles and never appears on the site.
+
+DOMAIN
+  upaharbhadra.com is managed at Squarespace Domains (sign in with Google).
+  The 4 "A" records (185.199.108-111.153) and the "www" CNAME (upaharbhadra.github.io)
+  point it to GitHub. Never delete the Google MX, TXT or DKIM records: they run your email.
+
+RESUME LINE
+  Portfolio: www.upaharbhadra.com
