@@ -12,6 +12,10 @@ WHAT EACH FILE DOES
   og.jpg       the picture shown when someone shares your link
   CNAME        tells GitHub your domain (www.upaharbhadra.com) - never delete it
 
+AUTOMATIC UPDATES
+  Claude is connected to this GitHub account and updates the site directly (no dragging).
+  The steps below are only for editing by hand.
+
 ADD A VIDEO TO A LESSON THAT IS "COMING SOON"
   1. On GitHub, open content.js and click the pencil (Edit).
   2. Find the lesson by its title.
