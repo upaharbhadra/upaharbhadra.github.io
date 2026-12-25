@@ -30,6 +30,21 @@ ADD A NEW SUB-TOPIC OR TOPIC
 The website shows topics and sub-topics only. The "part" field (like 4b) is just for
 YouTube and Instagram titles and never appears on the site.
 
+FREE AND PREMIUM LESSONS
+  Every lesson has "access": "free" or "access": "premium" in content.js.
+  Today every lesson is free. To make one paid, change it to "premium": the site then shows
+  only its title, summary and key points, with a lock, and a button to the course platform.
+  Never put paid videos or notes in this repository: everything on GitHub Pages is public.
+  The paid video itself must live on the course platform (for example Udemy).
+  When the first paid course is ready, edit "premium" in content.js:
+    "open": true, "platform": "Udemy" (or another), "url": the course page link.
+
+GOOGLE SEARCH
+  The site is registered in Google Search Console (signed in as yoube@upaharbhadra.com):
+    https://search.google.com/search-console?resource_id=sc-domain%3Aupaharbhadra.com
+  It was verified by the Google CNAME record at Squarespace - never delete that record.
+  sitemap.xml is submitted there. Check "Pages" in Search Console to see what Google has indexed.
+
 DOMAIN
   upaharbhadra.com is managed at Squarespace Domains (sign in with Google).
   The 4 "A" records (185.199.108-111.153) and the "www" CNAME (upaharbhadra.github.io)
