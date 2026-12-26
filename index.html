@@ -242,8 +242,8 @@ aside.side{position:sticky;top:92px;display:grid;gap:16px}
   <div class="fine" id="fine"></div>
 </div></footer>
 
-<script src="content.js"></script>
-<script src="notes.js"></script>
+<script src="content.js?v=6372e706"></script>
+<script src="notes.js?v=c722739e"></script>
 <script>
 {
 const S = window.SITE;
@@ -256,6 +256,8 @@ const canEmbed = /^https?:$/.test(location.protocol) && window.top === window.se
 const topics = S.topics, lessons = S.lessons;
 const NOTES = window.NOTES || {};
 lessons.forEach(l => Object.assign(l, NOTES[l.id] || {}));
+const NOW = Date.now(), isOut = x => !x.from || NOW >= Date.parse(x.from);  // scheduled videos appear at their release time
+lessons.forEach(l => { if (!isOut(l)) l.status = 'ready'; (l.shorts || []).forEach(sh => { if (!isOut(sh)) sh.id = ''; }); });
 const T = Object.fromEntries(topics.map(t => [t.id, t]));
 const L = Object.fromEntries(lessons.map(l => [l.id, l]));
 const inTopic = id => lessons.filter(l => l.topic === id);
